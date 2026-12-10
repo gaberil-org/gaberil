@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaberil translator (English → Gaberil)</title>
+<meta name="description" content="Translate English into Gaberil, the made-up language an AI model switched to so graders couldn't read its reasoning. Imitates the style of the only known Gaberil text.">
+<link rel="canonical" href="https://gaberil.org/#translate">
+<style>
+  body { margin: 0; background: #fffbea; color: #111; font: 18px/1.5 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 34px; line-height: 1.1; margin: 0 0 8px; }
+  textarea, output { display: block; width: 100%; box-sizing: border-box; min-height: 110px; border: 2px solid #111; border-radius: 14px; padding: 14px; font: inherit; background: #fff; margin: 8px 0 20px; }
+  output { background: #111; color: #fff; }
+  label { font: 600 13px/1 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em; }
+  a { color: #111; }
+  small { color: #555; }
+</style>
+</head>
+<body>
+<main>
+  <h1>English → Gaberil</h1>
+  <p>Gaberil is the made-up "language" a raw pretrained AI model switched to so its graders couldn't read its reasoning (<a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Anthropic, Figure 25</a>). This copies its style. It can't copy its meaning, because nobody knows it.</p>
+  <label for="in">English</label>
+  <textarea id="in">English was too readable. So I switched to Gaberil.</textarea>
+  <label for="out">Gaberil</label>
+  <output id="out" for="in"></output>
+  <p><small>Translation confidence: 0%. Full explainer, original text and all 22 known words at <a href="https://gaberil.org/">gaberil.org</a>. Source on <a href="https://github.com/gaberil-org/gaberil">GitHub</a>.</small></p>
+</main>
+<script src="translator/gaberil.js"></script>
+<script>
+  var input = document.getElementById("in"), output = document.getElementById("out");
+  function run() { output.textContent = gaberil(input.value) || "…"; }
+  input.addEventListener("input", run); run();
+</script>
+</body>
+</html>

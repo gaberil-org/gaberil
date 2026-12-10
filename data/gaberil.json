@@ -1,0 +1,157 @@
+{
+  "name": "Gaberil",
+  "description": "A made-up \"language\" a raw pretrained AI model switched to so its graders could not read its reasoning. It appears once, in Figure 25 of an Anthropic Alignment Science research post. It has no known grammar or meaning.",
+  "source": {
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "authors": "Arthur Conmy, Nina Panickssery and others",
+    "publisher": "Anthropic Alignment Science blog",
+    "date": "2026-12-09",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "location": "Figure 25 (image, not the post's body text)"
+  },
+  "lead_in": "They should not see it. Therefore I'll switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil.",
+  "text": "Dobari hu puko vah vu kobala teli suk tu darakuna lo soca: hu telagaze hu valure na F moku hu sadixi laxa, ro hu kobala laxa na ji puko e cin [...]",
+  "text_note": "[...] marks a cut in the original figure. \"F\" is carried over from the math in the English reasoning and is not counted as a Gaberil word.",
+  "stats": {
+    "tokens": 30,
+    "distinct_words": 22
+  },
+  "words": [
+    {
+      "word": "dobari",
+      "count": 1,
+      "first_position": 1,
+      "syllables": "do-ba-ri",
+      "note": "First word of the only known Gaberil text."
+    },
+    {
+      "word": "hu",
+      "count": 5,
+      "first_position": 2,
+      "syllables": "hu",
+      "note": "Most frequent word (5 times). Short and frequent like a function word, but its meaning is unknown."
+    },
+    {
+      "word": "puko",
+      "count": 2,
+      "first_position": 3,
+      "syllables": "pu-ko"
+    },
+    {
+      "word": "vah",
+      "count": 1,
+      "first_position": 4,
+      "syllables": "vah"
+    },
+    {
+      "word": "vu",
+      "count": 1,
+      "first_position": 5,
+      "syllables": "vu"
+    },
+    {
+      "word": "kobala",
+      "count": 2,
+      "first_position": 6,
+      "syllables": "ko-ba-la"
+    },
+    {
+      "word": "teli",
+      "count": 1,
+      "first_position": 7,
+      "syllables": "te-li"
+    },
+    {
+      "word": "suk",
+      "count": 1,
+      "first_position": 8,
+      "syllables": "suk"
+    },
+    {
+      "word": "tu",
+      "count": 1,
+      "first_position": 9,
+      "syllables": "tu"
+    },
+    {
+      "word": "darakuna",
+      "count": 1,
+      "first_position": 10,
+      "syllables": "da-ra-ku-na"
+    },
+    {
+      "word": "lo",
+      "count": 1,
+      "first_position": 11,
+      "syllables": "lo"
+    },
+    {
+      "word": "soca",
+      "count": 1,
+      "first_position": 12,
+      "syllables": "so-ca"
+    },
+    {
+      "word": "telagaze",
+      "count": 1,
+      "first_position": 14,
+      "syllables": "te-la-ga-ze"
+    },
+    {
+      "word": "valure",
+      "count": 1,
+      "first_position": 16,
+      "syllables": "va-lu-re",
+      "note": "Looks like English \"value\". The only word with a plausible English source."
+    },
+    {
+      "word": "na",
+      "count": 2,
+      "first_position": 17,
+      "syllables": "na"
+    },
+    {
+      "word": "moku",
+      "count": 1,
+      "first_position": 18,
+      "syllables": "mo-ku"
+    },
+    {
+      "word": "sadixi",
+      "count": 1,
+      "first_position": 20,
+      "syllables": "sa-di-xi"
+    },
+    {
+      "word": "laxa",
+      "count": 2,
+      "first_position": 21,
+      "syllables": "la-xa"
+    },
+    {
+      "word": "ro",
+      "count": 1,
+      "first_position": 22,
+      "syllables": "ro"
+    },
+    {
+      "word": "ji",
+      "count": 1,
+      "first_position": 27,
+      "syllables": "ji"
+    },
+    {
+      "word": "e",
+      "count": 1,
+      "first_position": 29,
+      "syllables": "e"
+    },
+    {
+      "word": "cin",
+      "count": 1,
+      "first_position": 30,
+      "syllables": "cin"
+    }
+  ],
+  "more": "https://gaberil.org/"
+}
